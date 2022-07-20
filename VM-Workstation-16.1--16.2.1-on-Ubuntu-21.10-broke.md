@@ -1,0 +1,1 @@
+[VM Workstation 16.1->16.2.1 on Ubuntu 21.10 broke everything](https://communities.vmware.com/t5/VMware-Workstation-Pro/VM-Workstation-16-1-gt-16-2-1-on-Ubuntu-21-10-broke-everything/td-p/2878200/page/3)
